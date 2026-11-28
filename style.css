@@ -1,0 +1,748 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #e6b94f;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(10, 20, 40, 0.75),
+        rgba(10, 20, 40, 0.75)
+    ), url("images/church.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #d6a33a;
+    color: #101d35;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+section:not(.hero) {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #101d35;
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.video-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.video-card video {
+    border-radius: 8px;
+}
+
+.video-card h3 {
+    margin-top: 15px;
+    color: #101d35;
+}
+
+.video-card p {
+    margin-top: 10px;
+}
+
+.live-page {
+    background: #f5f5f5;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.live-page h1 {
+    color: #101d35;
+    margin-bottom: 20px;
+}
+
+.live-video {
+    max-width: 900px;
+    margin: 35px auto;
+    background: #101d35;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.live-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 8px;
+}
+
+.live-page h2 {
+    margin: 25px 0;
+}
+
+.library-header {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.library-header h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.library-header p {
+    font-size: 18px;
+}
+
+.library-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.library-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.library-card h3 {
+    color: #101d35;
+    margin-bottom: 15px;
+}
+
+.library-card p {
+    margin-bottom: 25px;
+}
+
+.library-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.library-card .btn {
+    display: inline-block;
+}
+
+.library-header button {
+    background: #d6a33a;
+    color: #101d35;
+    border: none;
+    padding: 12px 22px;
+    margin: 15px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.library-header button:hover {
+    background: white;
+}
+
+.library-card audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.library-card video {
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.library-card .btn {
+    margin-top: 10px;
+}
+
+.mission-hero {
+    background: linear-gradient(
+        rgba(16, 29, 53, 0.85),
+        rgba(16, 29, 53, 0.85)
+    ), url("images/mission.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.mission-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.mission-hero p {
+    font-size: 19px;
+}
+
+.mission-hero button {
+    background: #d6a33a;
+    color: #101d35;
+    border: none;
+    padding: 12px 22px;
+    margin: 20px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.mission-content {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.mission-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+
+/* MISSION PAGE DESIGN */
+
+.mission-hero {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mission-hero h1 {
+    font-size: 46px;
+    letter-spacing: 1px;
+}
+
+.mission-hero p {
+    max-width: 750px;
+    line-height: 1.8;
+}
+
+.mission-hero button {
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.mission-hero button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* MISSION CARDS */
+
+.mission-content {
+    max-width: 1200px;
+    padding: 70px 25px;
+}
+
+.mission-card {
+    border-top: 4px solid #d6a33a;
+    line-height: 1.8;
+    transition: 0.3s ease;
+}
+
+.mission-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+}
+
+.mission-card h2 {
+    font-size: 23px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    .mission-hero {
+        padding: 70px 15px;
+    }
+
+    .mission-hero h1 {
+        font-size: 32px;
+    }
+
+    .mission-hero p {
+        font-size: 16px;
+    }
+
+    .mission-content {
+        padding: 40px 15px;
+    }
+}
+
+/* PROFESSIONAL NAVIGATION MENU */
+
+header {
+    position: relative;
+    z-index: 100;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    margin: 0;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #d6a33a;
+    color: #101d35;
+    transform: translateY(-2px);
+}
+
+nav a:focus {
+    outline: 2px solid #d6a33a;
+    outline-offset: 3px;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+    }
+}
+
+/* LION VOICE TABERNACLE LOGO */
+
+.main-header {
+    background: #101d35;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-symbol {
+    font-size: 55px;
+    border-right: 3px solid #d6a33a;
+    padding-right: 15px;
+}
+
+.logo-text h2 {
+    color: #d6a33a;
+    font-size: 25px;
+    margin: 0;
+}
+
+.logo-text h3 {
+    color: white;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin: 3px 0;
+}
+
+.logo-text p {
+    color: white;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* RESPONSIVE HEADER */
+
+@media (max-width: 900px) {
+    .main-header {
+        flex-direction: column;
+    }
+
+    .main-header nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo-text h2 {
+        font-size: 20px;
+    }
+
+    .logo-text h3 {
+        font-size: 16px;
+    }
+
+    .logo-symbol {
+        font-size: 42px;
+    }
+}
+
+/* PROFESSIONAL FOOTER */
+
+.main-footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main-footer h2 {
+    color: #d6a33a;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.footer-links a:hover {
+    color: #d6a33a;
+}
+
+.main-footer .copyright {
+    border-top: 1px solid #d6a33a;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+/* CONTACT FORM DESIGN */
+
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #d6a33a;
+    margin-bottom: 15px;
+}
+
+#contactForm {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#contactForm label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: #101d35;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#contactForm textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#contactForm button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: #101d35;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#contactForm button:hover {
+    background: #d6a33a;
+    color: #101d35;
+}
+/* MOBILE HAMBURGER MENU */
+
+.menu-toggle {
+    display: none;
+    background: #d6a33a;
+    color: #101d35;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 768px) {
+
+    .main-header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-header nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-header nav.active {
+        display: flex;
+    }
+
+    .main-header nav a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+/* ===== ADDITIONS: paste at the very BOTTOM of style.css ===== */
+
+/* Smooth scrolling, and keep anchor targets clear of the sticky header */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+/* Sticky header */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Second hero button */
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid #d6a33a;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background: #d6a33a;
+    color: #101d35;
+}
+
+.btn-small {
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+.btn-whatsapp {
+    background: #25d366;
+    color: #fff;
+}
+
+/* VISIT US */
+.visit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 35px auto 0;
+}
+
+.visit-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    border-top: 4px solid #d6a33a;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.visit-card h3 {
+    color: #101d35;
+    margin-bottom: 15px;
+}
+
+.visit-card p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.visit-card a:not(.btn) {
+    color: #101d35;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* CONTACT: phone and WhatsApp */
+.contact-details p {
+    margin-bottom: 8px;
+}
+
+.contact-details a {
+    color: #101d35;
+    font-weight: bold;
+}
+
+.contact-actions {
+    margin: 25px 0 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* FOOTER social links */
+.social-links {
+    margin: 15px 0 25px;
+}
+
+.social-links a {
+    color: #d6a33a;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+/* Current page section highlighted in the menu */
+nav a.current {
+    background: #d6a33a;
+    color: #101d35;
+}
+
+/* Back-to-top button */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    background: #d6a33a;
+    color: #101d35;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    z-index: 90;
+}
+
+/* Respect people who turn animations off */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+}
+
+/* Mobile: stack the two hero buttons neatly */
+@media (max-width: 600px) {
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
